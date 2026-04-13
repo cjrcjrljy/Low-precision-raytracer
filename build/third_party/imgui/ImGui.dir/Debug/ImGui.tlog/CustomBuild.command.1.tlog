@@ -1,0 +1,10 @@
+^D:\STUDY\COLLEGE_COURSE\DA_3_XIA\CG\LOWTRACER\LOW-PRECISION-RAYTRACER-MAIN\THIRD_PARTY\IMGUI\CMAKELISTS.TXT
+setlocal
+D:\Ware\TOOL\VS\Main\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -SD:/Study/college_course/da_3_xia/CG/LowTracer/Low-precision-raytracer-main -BD:/Study/college_course/da_3_xia/CG/LowTracer/Low-precision-raytracer-main/build --check-stamp-file D:/Study/college_course/da_3_xia/CG/LowTracer/Low-precision-raytracer-main/build/third_party/imgui/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,18 @@
+{
+  "cmake.configureSettings": {
+    "CMAKE_CUDA_ARCHITECTURES": "native",
+    "CMAKE_TOOLCHAIN_FILE": "F:/Study/vcpkg/scripts/buildsystems/vcpkg.cmake",
+    "CMAKE_CUDA_COMPILER": "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin/nvcc.exe",
+    "CMAKE_CUDA_TOOLKIT_ROOT_DIR": "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4"
+  },
+  "cmake.environment": {
+    "CUDA_PATH": "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4",
+    "CUDA_PATH_V12_4": "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4"
+  },
+  "cmake.generator": "Visual Studio 17 2022",
+  "cmake.platform": "x64",
+  "cmake.configureArgs": [],
+  "cmake.buildToolArgs": [],
+  "C_Cpp.default.compilerPath": "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe",
+  "C_Cpp.default.intelliSenseMode": "windows-msvc-x64"
+}
